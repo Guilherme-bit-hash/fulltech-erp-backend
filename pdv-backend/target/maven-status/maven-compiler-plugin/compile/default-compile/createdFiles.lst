@@ -1,0 +1,13 @@
+com\pdv\produto\ProdutoRepository.class
+com\pdv\usuario\Usuario.class
+com\pdv\usuario\UsuarioService.class
+com\pdv\produto\Produto.class
+com\pdv\produto\ProdutoController.class
+com\pdv\usuario\dto\UsuarioCreateRequest.class
+com\pdv\config\SecurityConfig.class
+com\pdv\usuario\UsuarioRepository.class
+com\pdv\config\ApiExceptionHandler.class
+com\pdv\usuario\dto\UsuarioResponse.class
+com\pdv\usuario\Perfil.class
+com\pdv\usuario\UsuarioController.class
+com\pdv\PdvApplication.class
