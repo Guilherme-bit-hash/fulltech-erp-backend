@@ -6,3 +6,8 @@ node_modules/
 .idea
 .vscode
 maven.zip
+target/
+*.zip
+*.log
+*.lck
+*~
